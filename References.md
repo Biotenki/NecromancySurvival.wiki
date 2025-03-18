@@ -20,3 +20,5 @@ https://www.youtube.com/watch?v=ivT8wpwhSzs - Different enemy types
 https://www.youtube.com/watch?v=5ZdD1LEWFXA - Health system
 
 https://www.youtube.com/watch?v=pz98OtOid5U - Health bar
+
+https://www.youtube.com/watch?v=WK0fBiytW_8 - AI obstacle avoidance
